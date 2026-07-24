@@ -1,0 +1,189 @@
+.bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+
+
+
+
+.card{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 40px;
+    color: white;
+    text-align: center;
+    width: 550px;
+    height: auto;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 30px;
+}
+
+.card img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid rgba(28, 27, 27, 0.3);
+    transition: all 0.3s ease;
+}
+
+
+.card img:hover{
+    transform: scale(1.05);
+    transition: 0.5s;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.card h1{
+    font-size: 30px;
+    font-family: "Rubik Mono One", monospace;
+    font-weight: 800;
+    color: rgba(255, 255, 255, 0.544);
+}
+
+.card pre{
+    font-size: 13px;
+    font-family: "Rubik Mono One", monospace;
+    color: rgba(255, 255, 255, 0.441);
+}
+.card hr{
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: none;
+    height: 1px;
+}
+
+
+
+.container {
+  display: flex;
+  margin-top: 10px;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.container2 {
+  display: flex;
+  margin-top: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn1 {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-family: "Rubik Mono One", monospace;
+  color: rgba(255, 255, 255, 0.644);
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 270px;
+}
+.btn2 {
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 16px;
+  font-family: "Rubik Mono One", monospace;
+  color: rgba(255, 255, 255, 0.644);
+  background-color: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+footer {
+    font-size: 30px;
+    font-family: "Onest", sans-serif;
+    color: rgba(255, 255, 255, 0.544);
+    text-align: center;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.container a, .container2 a {
+  display: inline-block;
+  width: 100%;
+}
+
+.typing-text {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  border-right: 3px solid rgba(252, 252, 255, 0.368);
+  font-family: monospace;
+  font-size: 24px;
+  width: 0;
+  
+  animation: 
+    typing 8s steps(46) infinite,
+    blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+  0% { width: 0; }          
+  45% { width: 46ch; }  
+  75% { width: 46ch; }     
+  99% { width: 0; }        
+  100% { width: 0; }    
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:768px){
+
+  .card{
+    width: 80%;
+    padding: 20px;
+  }
+
+  .card pre{
+    font-size: 50%;
+  }
+
+  .container {
+    flex-direction: column;
+  }
+
+
+  .btn1{
+    min-width: 100%;
+  }
+
+
+
+}
